@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2c">
+  <title>Usta paneli — Jamshid Sartaroshxonasi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap&subset=cyrillic" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="admin-page">
+  <div class="topline"><span class="topline__pole" aria-hidden="true"></span><span data-i18n="topline">ANIQLIK. USLUB. O'ZINGIZGA ISHONCH.</span><span class="topline__pole" aria-hidden="true"></span></div>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"><span></span><span></span><span></span></span><span class="brand__text"><strong>JAMSHID</strong><small>SARTAROSHXONASI</small></span></a>
+    <a class="admin-back" href="index.html"><span aria-hidden="true">←</span> <span data-i18n="backToSite">Saytga qaytish</span></a>
+    <div class="header-actions"><div class="language-switch" role="group" aria-label="Til / Язык"><button type="button" class="language-switch__button is-active" data-language="uz" aria-pressed="true">UZ</button><button type="button" class="language-switch__button" data-language="ru" aria-pressed="false">RU</button></div><div class="shop-status is-loading" id="admin-status"><span class="shop-status__dot"></span><span id="admin-status-label" data-i18n="statusLoading">Holat tekshirilmoqda</span></div></div>
+  </header>
+  <main class="admin-main section-wrap">
+    <section class="admin-login-card" id="login-panel">
+      <p class="eyebrow"><span class="eyebrow__line"></span><span data-i18n="adminEyebrow">FAQAT USTA UCHUN</span></p><h1 data-i18n="adminTitle">Boshqaruv paneli</h1><p class="admin-intro" data-i18n="adminIntro">Navbatni boshqarish uchun hisobingizga kiring.</p>
+      <form id="login-form" class="admin-login-form"><label class="field-label" for="admin-email" data-i18n="emailLabel">Elektron pochta</label><input class="form-control" id="admin-email" name="email" type="email" autocomplete="username" required><label class="field-label" for="admin-password" data-i18n="passwordLabel">Parol</label><input class="form-control" id="admin-password" name="password" type="password" autocomplete="current-password" required><button class="button button--red button--wide" id="login-submit" type="submit"><span data-i18n="loginButton">Kirish</span><span class="button__arrow" aria-hidden="true">↗</span></button><p class="form-message" id="login-message" role="alert" hidden></p></form>
+    </section>
+
+    <section class="admin-dashboard" id="dashboard" hidden>
+      <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow__line"></span><span data-i18n="adminEyebrow">FAQAT USTA UCHUN</span></p><h1 data-i18n="adminTitle">Boshqaruv paneli</h1></div><button class="button button--outline admin-logout" id="logout-button" type="button" data-i18n="logoutButton">Chiqish</button></div>
+      <div class="admin-toolbar"><div><span class="admin-meta" id="admin-appointment-count">0</span><span data-i18n="adminPeople"> ta mijoz navbatda</span></div><div class="admin-toolbar__actions"><button type="button" class="button button--small button--outline" id="shop-toggle"><span data-i18n="closeShop">Salon yopiq</span></button><button type="button" class="button button--small button--danger-outline" id="clear-queue" data-i18n="clearQueue">Navbatni tozalash</button></div></div>
+      <p class="admin-notice" id="admin-notice" role="status" aria-live="polite" hidden></p>
+      <div class="admin-layout">
+        <section class="admin-queue-panel"><div class="panel-heading"><h2 data-i18n="adminQueueTitle">Joriy navbat</h2><span class="live-dot"></span></div><div class="admin-queue" id="admin-queue"></div><p class="queue-empty" id="admin-queue-empty" hidden data-i18n="adminQueueEmpty">Navbat hozircha bo'sh.</p></section>
+        <aside class="admin-side">
+          <section class="admin-settings-panel"><div class="panel-heading"><h2 data-i18n="settingsTitle">Sozlamalar</h2><span aria-hidden="true">⚙</span></div><form id="settings-form"><label class="field-label" for="card-number" data-i18n="cardLabel">To'lov kartasi raqami</label><input class="form-control" id="card-number" type="text" inputmode="numeric" maxlength="32"><button class="button button--navy button--wide" id="save-settings" type="submit" data-i18n="saveSettings">Sozlamalarni saqlash</button><p class="form-message" id="settings-message" role="status" hidden></p></form></section>
+          <section class="admin-settings-panel"><div class="panel-heading"><h2 data-i18n="addClientTitle">Mijoz qo'shish</h2><span aria-hidden="true">＋</span></div><form id="add-client-form"><label class="field-label" for="new-client-name" data-i18n="nameLabel">Ismingiz</label><input class="form-control" id="new-client-name" type="text" maxlength="60" required><label class="field-label" for="new-client-service" data-i18n="serviceLabel">Xizmatni tanlang</label><select class="form-control" id="new-client-service" required></select><button class="button button--navy button--wide" type="submit" id="add-client-submit" data-i18n="addClientButton">Navbatga qo'shish</button></form></section>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer admin-footer"><a class="brand brand--footer" href="index.html"><span class="brand__mark" aria-hidden="true"><span></span><span></span><span></span></span><span class="brand__text"><strong>JAMSHID</strong><small>SARTAROSHXONASI</small></span></a><p data-i18n="footerLine">Yaxshi ko'rinish — bu o'zingizga bo'lgan hurmat.</p><span class="footer-copy">© <span id="year"></span> Jamshid Sartaroshxonasi</span></footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
